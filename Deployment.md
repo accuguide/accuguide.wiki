@@ -1,0 +1,1 @@
+Accuguide is currently deployed on Netlify with the custom domain accuguide.org. Netlify's branch deploy feature is used to serve a beta version of Accuguide at https://beta.accuguide.org. Our database is hosted on Supabase.
