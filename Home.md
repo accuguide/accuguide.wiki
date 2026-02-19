@@ -1,3 +1,1 @@
-Welcome to the Accuguide wiki!
-
-The sidebar on the right has links to all currently available pages on the wiki.
+Welcome to the Accuguide Wiki! This is currently a work in progress.
